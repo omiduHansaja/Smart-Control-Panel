@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:deviceManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:deviceManager.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:doorLock.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:doorLock.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:lighting.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:lighting.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:projector.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:projector.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:airConditioning.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:airConditioning.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:securityCamera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:securityCamera.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:device.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:device.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{009821FA-8711-4291-8BBC-B39CF6029AF4}|G21328038.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 294,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "device.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.hpp",
+              "RelativeDocumentMoniker": "device.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.hpp",
+              "RelativeToolTip": "device.hpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:19:59.389Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "device.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.cpp",
+              "RelativeDocumentMoniker": "device.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\device.cpp",
+              "RelativeToolTip": "device.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:20:19.651Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "securityCamera.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.hpp",
+              "RelativeDocumentMoniker": "securityCamera.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.hpp",
+              "RelativeToolTip": "securityCamera.hpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:21:14.222Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "securityCamera.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.cpp",
+              "RelativeDocumentMoniker": "securityCamera.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\securityCamera.cpp",
+              "RelativeToolTip": "securityCamera.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:21:41.06Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "airConditioning.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.hpp",
+              "RelativeDocumentMoniker": "airConditioning.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.hpp",
+              "RelativeToolTip": "airConditioning.hpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:22:09.766Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "airConditioning.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.cpp",
+              "RelativeDocumentMoniker": "airConditioning.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\airConditioning.cpp",
+              "RelativeToolTip": "airConditioning.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:22:25.452Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "projector.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.hpp",
+              "RelativeDocumentMoniker": "projector.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.hpp",
+              "RelativeToolTip": "projector.hpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:22:55.217Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "projector.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.cpp",
+              "RelativeDocumentMoniker": "projector.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\projector.cpp",
+              "RelativeToolTip": "projector.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAGoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:23:05.867Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "lighting.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.hpp",
+              "RelativeDocumentMoniker": "lighting.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.hpp",
+              "RelativeToolTip": "lighting.hpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:23:26.089Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "lighting.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.cpp",
+              "RelativeDocumentMoniker": "lighting.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\lighting.cpp",
+              "RelativeToolTip": "lighting.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:23:38.066Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "doorLock.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.hpp",
+              "RelativeDocumentMoniker": "doorLock.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.hpp",
+              "RelativeToolTip": "doorLock.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-25T15:23:53.968Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "doorLock.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.cpp",
+              "RelativeDocumentMoniker": "doorLock.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\doorLock.cpp",
+              "RelativeToolTip": "doorLock.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:24:05.831Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "deviceManager.hpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.hpp",
+              "RelativeDocumentMoniker": "deviceManager.hpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.hpp",
+              "RelativeToolTip": "deviceManager.hpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-19T07:44:20.106Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "deviceManager.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.cpp",
+              "RelativeDocumentMoniker": "deviceManager.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\deviceManager.cpp",
+              "RelativeToolTip": "deviceManager.cpp",
+              "ViewState": "AgIAANIAAAAAAAAAAAAAANwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T07:45:16.588Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\2nd Year\\Advanced Programming\\Assignment\\Assignment(Project)\\Submitted\\G21328038_Advanced_Programming_Omidu-1\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-25T15:11:13.842Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
